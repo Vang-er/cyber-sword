@@ -1,0 +1,11 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+C1,C_0603_Generic,1,100nf,
+C2,0805,1,4.7uf,
+"D1, D10, D2, D3, D4, D5, D6, D7, D8, D9",LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm,10,WS2812B,
+J1,USB_C_Receptacle_HRO_TYPE-C-31-M-12,1,USB_C_Receptacle_USB2.0_16P,
+R3,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,4.7K,
+R4,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,330ohm,
+SW1,Button_CnK_PTS636.0_6x3.5mm,1,Switch_Tactile_CnK,
+SW2,Switch_Slide_Top_CnK_JS102011SCQN_8.5x3.5mm,1,Switch_Slide_Top_CnK,
+U1,WCH_QFN12_2x2_P0.4_EP1.1,1,CH32X035D8U6,
+U2,ST_SOT23-6L_USBLC6,1,USBLC6-2SC6,
